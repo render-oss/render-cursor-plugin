@@ -6,13 +6,9 @@ Cursor Marketplace plugins for deploying, debugging, and monitoring applications
 
 - **render**: Rules, skills, agents, commands, hooks, and MCP config for the full Render workflow. See [`plugins/render/README.md`](plugins/render/README.md).
 
-## Skills sync
+## Skills
 
-Skills in `plugins/render/skills/` are synced automatically from [render-oss/skills](https://github.com/render-oss/skills). A GitHub Action runs daily and opens a PR when changes are detected. To sync manually:
-
-```bash
-./scripts/sync-skills.sh
-```
+This repository is published automatically. Don't edit it directly; skills in `plugins/render/skills/` match [render-oss/skills](https://github.com/render-oss/skills). Report problems as issues.
 
 ## Adding plugins
 
