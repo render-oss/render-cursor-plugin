@@ -17,10 +17,6 @@ This plugin declares the hosted Render MCP server in `.mcp.json` with the pre-re
 
 No `RENDER_API_KEY` or manual `~/.cursor/mcp.json` entry is needed for the plugin-provided MCP connection. Manual API-key setup is still useful for other AI tools or the Render CLI fallback.
 
-## Skills sync
+## Skills
 
-Skills in `skills/` are synced automatically from the [render-oss/skills](https://github.com/render-oss/skills) repository. A GitHub Action runs daily and opens a PR when changes are detected. To sync manually:
-
-```bash
-./scripts/sync-skills.sh
-```
+Skills in `skills/` match the [render-oss/skills](https://github.com/render-oss/skills) repository and are published automatically. Don't edit them here.
